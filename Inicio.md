@@ -49,7 +49,7 @@ automático, que permita relacionar de manera automática un texto según los OD
 7. Mapa de actores - 
 [Mapa actores.xlsx](https://github.com/JackRakham/UNFPA-ODS-Clasification-model/files/12910824/Mapa.actores.xlsx)
 
-8. Trabajo en equipo y organización - Wiki - Equipo
+8. Trabajo en equipo y organización - [Equipo](https://github.com/JackRakham/UNFPA-ODS-Clasification-model/wiki/Equipo)
 
 
 
