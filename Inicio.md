@@ -36,8 +36,8 @@ automático, que permita relacionar de manera automática un texto según los OD
 
 # Índice de contenido del proyecto:
 
-1. Documento que describe como se aplicó la metodología de analítica de textos - Repositorio
-2. Entendimiento del negocio - Notebook Sección 1.
+1. Entendimiento del negocio - Notebook Sección 1.1 
+2. Descripción de como se aplicó la metodología de analítica de textos - Notebook Sección 1.2
 3. Entendimiento y preparación de datos - Notebook Sección 2
 4. Modelado y evaluación - Notebook Sección 3 a 5
 5. Resultados - Notebook <br>
