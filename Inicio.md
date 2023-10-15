@@ -1,3 +1,5 @@
+#Descripción del proyecto
+
 Este es un proyecto dedicado al curso Inteligencia de Negocios. Esta basado en los objetivos de desarrollo sostenible definidos los la ONU. Para más información leer el informe del repositorio.
 
 ### Contexto:
@@ -27,3 +29,6 @@ automático, que permita relacionar de manera automática un texto según los OD
 ### Criterios de éxito:
 
 <p>Se espera que el modelo construido tenga un desempeño mayor al 98%. De tal forma que se pueda generalizar para su uso practico<p/>
+
+
+##Organización de los entregables:
