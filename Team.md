@@ -1,26 +1,3 @@
-<style>
-  table {
-    width: 100%; /* Ancho de la tabla al 100% del contenedor */
-    border-collapse: collapse; /* Colapso de bordes para una apariencia más limpia */
-  }
-
-  th {
-    background-color: #333; /* Color de fondo para los encabezados */
-    color: white; /* Color de texto en los encabezados */
-    font-weight: bold; /* Texto en negrita en los encabezados */
-    padding: 10px; /* Relleno para espacio alrededor del contenido */
-  }
-
-  th, td {
-    border: 1px solid #ddd; /* Borde en todas las celdas */
-    text-align: center; /* Alineación central del texto */
-  }
-
-  td {
-    padding: 10px; /* Relleno para espacio alrededor del contenido */
-  }
-</style>
-
 
 <p>Estos fueron los roles y funciones asignadas a cada miembro del equipo<p>
 
