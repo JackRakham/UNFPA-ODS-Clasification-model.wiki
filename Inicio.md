@@ -32,5 +32,15 @@ automático, que permita relacionar de manera automática un texto según los OD
 
 <p>Se espera que el modelo construido tenga un desempeño mayor al 98%. De tal forma que se pueda generalizar para su uso practico<p/>
 
+<hr>
 
-## Organización de los entregables:
+# Índice de contenido del proyecto:
+
+1. Documento que describe como se aplicó la metodología de analítica de textos - Repositorio
+2. Entendimiento del negocio - Notebook
+3. Entendimiento y preparación de datos - Notebook
+4. Modelado y evaluación - Notebook
+5. Resultados - Notebook
+6. Análisis de resultados - Video Wiki
+7. Mapa de actores - Repositorio - Mapa actores.xlsx
+8. Trabajo en equipo y organización - Wiki - Equipo
