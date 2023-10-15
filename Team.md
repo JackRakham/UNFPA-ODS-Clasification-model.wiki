@@ -1,25 +1,4 @@
-<style>
-  table {
-    width: 100%; /* Ancho de la tabla al 100% del contenedor */
-    border-collapse: collapse; /* Colapso de bordes para una apariencia más limpia */
-  }
 
-  th {
-    background-color: #333; /* Color de fondo para los encabezados */
-    color: white; /* Color de texto en los encabezados */
-    font-weight: bold; /* Texto en negrita en los encabezados */
-    padding: 10px; /* Relleno para espacio alrededor del contenido */
-  }
-
-  th, td {
-    border: 1px solid #ddd; /* Borde en todas las celdas */
-    text-align: center; /* Alineación central del texto */
-  }
-
-  td {
-    padding: 10px; /* Relleno para espacio alrededor del contenido */
-  }
-</style>
 
 
 En este ejemplo, hemos definido un estilo CSS en un bloque <style> que se aplica a la tabla y los encabezados. Los estilos incluyen un fondo oscuro para los encabezados (background-color), texto en blanco (color), texto en negrita (font-weight), y espacio alrededor del contenido (padding). También hemos definido un borde (border) para todas las celdas de la tabla.
