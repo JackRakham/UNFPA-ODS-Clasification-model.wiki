@@ -10,16 +10,16 @@ El líder de analítica se encargó de mantener la coherencia del proyecto segú
 
 <table>
   <tr>
-    <th>Encabezado 1</th>
-    <th>Encabezado 2</th>
-    <th>Encabezado 3</th>
-    <th>Encabezado 4</th>
+    <th>Rol</th>
+    <th>Asignado</th>
+    <th>Función</th>
+    <th>Tiempo invertido(hrs)</th>
   </tr>
   <tr>
-    <td>Fila 1, Col 1</td>
-    <td>Fila 1, Col 2</td>
-    <td>Fila 1, Col 3</td>
-    <td>Fila 1, Col 4</td>
+    <td>Líder del proyecto</td>
+    <td>Juan Coronel</td>
+    <td>El líder del proyecto se encargó se crear y asignar las tareas correspondientes a la ejecución del proyecto.</td>
+    <td>4hrs</td>
   </tr>
   <tr>
     <td>Fila 2, Col 1</td>
