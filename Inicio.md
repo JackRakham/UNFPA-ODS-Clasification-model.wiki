@@ -46,7 +46,7 @@ automático, que permita relacionar de manera automática un texto según los OD
    5.3. Resultados BERT - Sección 5.3 <br>
    5.4. Conclusiones modelos - Sección 6 <br>
 6. Análisis de resultados - Repo - linkvideo.txt
-7. Mapa de actores - Repositorio - 
+7. Mapa de actores - 
 [Mapa actores.xlsx](https://github.com/JackRakham/UNFPA-ODS-Clasification-model/files/12910824/Mapa.actores.xlsx)
 
 8. Trabajo en equipo y organización - Wiki - Equipo
