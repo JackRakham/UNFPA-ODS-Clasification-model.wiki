@@ -1,4 +1,4 @@
-#Descripción del proyecto
+# Descripción del proyecto
 
 Este es un proyecto dedicado al curso Inteligencia de Negocios. Esta basado en los objetivos de desarrollo sostenible definidos los la ONU. Para más información leer el informe del repositorio.
 
