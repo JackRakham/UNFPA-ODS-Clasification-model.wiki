@@ -69,6 +69,11 @@
 ### Reunión de planeación 7/10/23
 <p>Concretamos que hacer y como debía ser nuestra solución. Decidimos que algoritmos usar. Cada uno implementará un algoritmo y el que mejor métricas tenga será el que clasifique los datos sin labels.<p/>
 
+### Reunión de seguimiento 12/10/23
+<p>Decidimos que algoritmo funciona mejor y repartimos tareas para lo que faltaba del proyecto fuera del notebook.<p/>
+
+### Reunión de finalización 15/10/23
+<p>Después de tener todo listo, nos reunimos para revisar que todo estuviera bien antes de hacer la entrega.<p/>
 
 
 
