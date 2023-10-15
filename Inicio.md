@@ -22,3 +22,8 @@ particular.</p>
 
 Desarrollar un modelo de clasificación, con técnicas de aprendizaje 
 automático, que permita relacionar de manera automática un texto según los ODS.<p>
+
+
+### Criterios de éxito:
+
+<p>Se espera que el modelo construido tenga un desempeño mayor al 98%. De tal forma que se pueda generalizar para su uso practico<p/>
