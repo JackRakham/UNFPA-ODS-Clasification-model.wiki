@@ -37,10 +37,14 @@ automático, que permita relacionar de manera automática un texto según los OD
 # Índice de contenido del proyecto:
 
 1. Documento que describe como se aplicó la metodología de analítica de textos - Repositorio
-2. Entendimiento del negocio - Notebook
-3. Entendimiento y preparación de datos - Notebook
-4. Modelado y evaluación - Notebook
-5. Resultados - Notebook
+2. Entendimiento del negocio - Notebook Sección 1.
+3. Entendimiento y preparación de datos - Notebook Sección 2
+4. Modelado y evaluación - Notebook Sección 3 a 5
+5. Resultados - Notebook 
+   5.1. Resultados TF-IDF - Sección 3.3
+   5.2. Resultados bag of words - Sección 4.4
+   5.3. Resultados BERT - Sección 5.3
+   5.4. Conclusiones modelos - Sección 6
 6. Análisis de resultados - Video Wiki
 7. Mapa de actores - Repositorio - Mapa actores.xlsx
 8. Trabajo en equipo y organización - Wiki - Equipo
