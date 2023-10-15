@@ -1,15 +1,5 @@
 
 
-
-En este ejemplo, hemos definido un estilo CSS en un bloque <style> que se aplica a la tabla y los encabezados. Los estilos incluyen un fondo oscuro para los encabezados (background-color), texto en blanco (color), texto en negrita (font-weight), y espacio alrededor del contenido (padding). También hemos definido un borde (border) para todas las celdas de la tabla.
-
-Puedes personalizar los estilos CSS según tus necesidades, cambiando los valores de las propiedades CSS para adaptar el aspecto de los encabezados de la tabla a tu diseño específico.
-
-
-
-
-
-
 <table>
   <tr>
     <th>Rol</th>
