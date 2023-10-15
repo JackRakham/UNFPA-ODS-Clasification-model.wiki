@@ -35,7 +35,7 @@
 </table>
 
 ## Asignación de puntos acorde a lo entregado:
-
+<p>Esta asignación fue hecha teniendo en cuenta las responsabilidades de cada miembro del equipo, su importancia y su respectivo cumplimiento. Como se puede ver la distribución es uniforme.<p/>
 <table>
   <tr>
     <th>Nombre</th>
