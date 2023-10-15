@@ -75,7 +75,7 @@
 <p>Decidimos que algoritmo funciona mejor y repartimos tareas para lo que faltaba del proyecto fuera del notebook.<p/>
 
 ### Reunión de finalización 15/10/23
-<p>Después de tener todo listo, nos reunimos para revisar que todo estuviera bien antes de hacer la entrega.<p/>
+<p>Después de tener todo listo, nos reunimos para revisar que todo estuviera bien antes de hacer la entrega. Una vez hecha la entrega reflexionamos sobre lo que nos hizo falta. Decidimos que debemos organizaros mejor para repartir las tareas que no se califican individualmente<p/>
 
 
 
