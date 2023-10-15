@@ -34,8 +34,11 @@
   </tr>
 </table>
 <p>Es importante añadir que todos invertimos aproximadamente la misma cantidad de tiempo (4 horas) a la implementación del modelo clasificador<p/>
+
 ## Asignación de puntos acorde a lo entregado:
+
 <p>Esta asignación fue hecha teniendo en cuenta las responsabilidades de cada miembro del equipo, su importancia y su respectivo cumplimiento. Como se puede ver la distribución es uniforme.<p/>
+
 <table>
   <tr>
     <th>Nombre</th>
@@ -56,7 +59,8 @@
   
 </table>
 
-##Bitácora
+## Bitácora
+
 <p>Esta bitácora es un registro de las reuniones que tuvimos a lo largo del proyecto<p/> 
 
 ###Reunión de planeación 5/10/23
