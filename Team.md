@@ -63,7 +63,12 @@
 
 <p>Esta bitácora es un registro de las reuniones que tuvimos a lo largo del proyecto<p/> 
 
-### Reunión de planeación 5/10/23
+### Reunión de integración 5/10/23
 <p>Acordamos los roles de cada integrante. Además, creamos un grupo de whatsapp en cual nos vamos a ir organizando espontáneamente a lo largo del proyecto.  <p/>
+
+### Reunión de planeación 7/10/23
+<p>Concretamos que hacer y como debía ser nuestra solución. Decidimos que algoritmos usar. Cada uno implementará un algoritmo y el que mejor métricas tenga será el que clasifique los datos sin labels.<p/>
+
+
 
 
