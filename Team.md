@@ -1,5 +1,5 @@
 
-<p>Estos fueron los roles y funciones asignadas a cada miembro del equipo<p>
+## En esta sección puede encontrar como fue la repartición de roles y funciones del equipo
 
 <table>
   <tr>
@@ -32,4 +32,26 @@
     <td>El líder de analítica se encargó de mantener la coherencia del proyecto según los objetivos planteados en un inicio.</td>
     <td>1</td>
   </tr>
+</table>
+
+## Asignación de puntos acorde a lo entregado:
+
+<table>
+  <tr>
+    <th>Nombre</th>
+    <th>Puntos</th>
+  </tr>
+  <tr>
+    <td>Juan Coronel</td>
+    <td>35</td>
+  </tr>
+  <tr>
+    <td>Julián Villate</td>
+    <td>33</td>
+  </tr>
+  <tr>
+    <td>Andrés Párraga</td>
+    <td>32</td>
+  </tr>
+  
 </table>
