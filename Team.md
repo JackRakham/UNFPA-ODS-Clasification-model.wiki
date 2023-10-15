@@ -1,4 +1,4 @@
-
+Estos fueron los roles y funciones asignadas a cada miembro del equipo
 
 <table>
   <tr>
