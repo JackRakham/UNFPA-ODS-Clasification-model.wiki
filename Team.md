@@ -59,6 +59,7 @@
   
 </table>
 
+<hr>
 ## Bitácora
 
 <p>Esta bitácora es un registro de las reuniones que tuvimos a lo largo del proyecto<p/> 
