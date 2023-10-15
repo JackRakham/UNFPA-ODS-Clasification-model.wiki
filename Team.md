@@ -56,5 +56,10 @@
   
 </table>
 
-###Bitacora
-<p>Esta bitacora es un registro de las reuniones que tuvimos a lo largo del proyecto<p/> 
+##Bitácora
+<p>Esta bitácora es un registro de las reuniones que tuvimos a lo largo del proyecto<p/> 
+
+###Reunión de planeación 5/10/23
+<p>Acordamos los roles de cada integrante. Además, creamos un grupo de whatsapp en cual nos vamos a ir organizando espontáneamente a lo largo del proyecto.  <p/>
+
+
