@@ -9,28 +9,34 @@ El líder de datos se encargó de entender y analizar los datos para convertirlo
 El líder de analítica se encargó de mantener la coherencia del proyecto según los objetivos planteados en un inicio.
 
 <table>
-  <thead>
-    <tr>
-      <th>Rol</th>
-      <th>Función</th>
-      <th>Nombre</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Rol 1</td>
-      <td>Función 1</td>
-      <td>Nombre 1</td>
-    </tr>
-    <tr>
-      <td>Rol 2</td>
-      <td>Función 2</td>
-      <td>Nombre 2</td>
-    </tr>
-    <tr>
-      <td>Rol 3</td>
-      <td>Función 3</td>
-      <td>Nombre 3</td>
-    </tr>
-  </tbody>
+  <tr>
+    <th>Encabezado 1</th>
+    <th>Encabezado 2</th>
+    <th>Encabezado 3</th>
+    <th>Encabezado 4</th>
+  </tr>
+  <tr>
+    <td>Fila 1, Col 1</td>
+    <td>Fila 1, Col 2</td>
+    <td>Fila 1, Col 3</td>
+    <td>Fila 1, Col 4</td>
+  </tr>
+  <tr>
+    <td>Fila 2, Col 1</td>
+    <td>Fila 2, Col 2</td>
+    <td>Fila 2, Col 3</td>
+    <td>Fila 2, Col 4</td>
+  </tr>
+  <tr>
+    <td>Fila 3, Col 1</td>
+    <td>Fila 3, Col 2</td>
+    <td>Fila 3, Col 3</td>
+    <td>Fila 3, Col 4</td>
+  </tr>
+  <tr>
+    <td>Fila 4, Col 1</td>
+    <td>Fila 4, Col 2</td>
+    <td>Fila 4, Col 3</td>
+    <td>Fila 4, Col 4</td>
+  </tr>
 </table>
